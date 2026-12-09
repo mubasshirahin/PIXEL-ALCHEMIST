@@ -79,8 +79,6 @@ gantt
     Re-upload of source, assets and Level 3 (112 commits) :done, b1, 2025-03-15, 1d
     README and screenshots (19 commits)             :done, b2, 2025-03-16, 1d
     README polish (2 commits)                       :done, b3, 2025-03-17, 1d
-    section Redesign
-    Docs, CI/CD and repo templates                  :active, c1, 2026-12-10, 1d
 ```
 
 ## 4. Known issues found while documenting

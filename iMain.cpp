@@ -320,10 +320,8 @@ void iKeyboard(unsigned char key)
 	}
 
 	if (nearrDig && pickedShovel && key == 'x' && level2BG && level2 && fireCollected){
-		if (fireCollected){
-			digDone = true;
-			_instruction9 = true;
-		}
+		digDone = true;
+		_instruction9 = true;
 	}
 
 	if (nearAir && key == 'x' &&level2BG && level2){

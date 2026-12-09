@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Gameplay video
+    url: https://www.youtube.com/watch?v=kd8M45eKhvQ
+    about: Watch a full playthrough before reporting a "how do I…" question.
+  - name: Design documentation
+    url: https://github.com/mubasshirahin/PIXEL-ALCHEMIST/tree/main/docs
+    about: Requirements, UML and the full controls reference.

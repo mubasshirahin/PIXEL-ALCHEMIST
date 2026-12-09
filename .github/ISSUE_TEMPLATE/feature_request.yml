@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a puzzle, level or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the game better?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - New puzzle / level
+        - Controls and UX
+        - Art and audio
+        - Code quality / refactor
+        - Build and CI

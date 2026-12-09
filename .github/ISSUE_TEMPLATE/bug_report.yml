@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the game doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting! Please tell us where in the game it happened.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Title / main menu
+        - Level 1 (foggy forest)
+        - Level 2 (windmill valley)
+        - Level 3, map 1 (rope and waterfall)
+        - Level 3, map 2 (lens and lava)
+        - Level 3, map 3 (guardian and boat)
+        - Building the project
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start Level 2
+        2. Pick up the shovel
+        3. Press X at the dig spot
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Windows and Visual Studio version
+      placeholder: Windows 11, VS 2022 (v143) / CI artifact
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot or console output

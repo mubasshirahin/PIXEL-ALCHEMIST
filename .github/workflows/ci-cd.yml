@@ -38,7 +38,8 @@ jobs:
           cppcheck --language=c++ --std=c++11 --enable=warning \
             --error-exitcode=1 --inline-suppr --quiet \
             --suppress=missingIncludeSystem \
-            -i glut.h -i glaux.h -i stb_image.h -i iGraphics.h -i bitmap_loader.h \
+            --suppress='*:glut.h' --suppress='*:glaux.h' \
+            --suppress='*:stb_image.h' --suppress='*:iGraphics.h' \
             -D_WIN32 iMain.cpp
 
   build:

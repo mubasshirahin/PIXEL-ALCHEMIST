@@ -59,8 +59,8 @@ jobs:
       - name: Build with MSBuild
         shell: pwsh
         env:
-          # glaux.lib was built against the pre-2015 CRT; this keeps it linkable on the current toolset.
-          LINK: legacy_stdio_definitions.lib
+          # glaux.lib predates the 2015 CRT and SafeSEH; these flags keep it linkable on the current toolset.
+          LINK: legacy_stdio_definitions.lib /SAFESEH:NO
         run: >
           msbuild "${{ env.PROJECT }}"
           /p:Configuration=${{ matrix.configuration }}

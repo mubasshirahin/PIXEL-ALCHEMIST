@@ -48,7 +48,7 @@ Pixel Alchemist is a single-player puzzle adventure. A character is lost in a my
 |---|---|---|
 | FR-11 | Floating Fire and Water elements shall be collectable with X. | `FireIcon.h`, `waterIcon.h` |
 | FR-12 | Collecting both shall show a steam instruction; confirming it shall clear the fog and reveal the portal. | `FogAnimation.h` `checkFogClear()` |
-| FR-13 | At the portal the player shall press U to unlock and E to enter Level 2. | `levelTwoTransition.h` `goTolevel2()` |
+| FR-13 | Near the portal a prompt shall ask the player to press U to unlock and then E to enter Level 2. (The key handlers themselves do not re-check position; see known issues in 08.) | `levelTwoTransition.h` `goTolevel2()` |
 
 ### Level 2: Windmill valley
 | ID | Requirement | Source |
@@ -68,7 +68,7 @@ Pixel Alchemist is a single-player puzzle adventure. A character is lost in a my
 | FR-22 | T shall throw the rope upward from the bottom path; it latches only if released between x 530 and 560. Otherwise it resets. | `throwRope()`, `updateRope()` |
 | FR-23 | After a successful throw, P shall pull the rope, releasing an animated waterfall and a Water element (X). | `toPull()`, `showPani()` |
 | FR-24 | The Down arrow at the bottom edge shall move to the second map. | `nextPage1()`, `iSpecialKeyboard()` |
-| FR-25 | On map 2, a glass lens (X) shall let the player light Fire (F) and then collect Earth (X). | `showGlass()`, `lightUp()`, `showToPickingEarth()` |
+| FR-25 | On map 2, a glass lens (X) shall let the player light Fire (F). Reaching the dirt pile while holding Water shall collect Earth (X clears the pile). | `showGlass()`, `lightUp()`, `showToPickingEarth()` |
 | FR-26 | Combining Fire and Earth shall create lava that kills the seven plant enemies and unblocks the upper area. | `checkForInstruction()`, `showLava()`, `showDead()`, `blockMovement()` |
 | FR-27 | On map 3, a guardian shall patrol a rectangle. T shall throw a lava ball that defeats it on contact. | `updateBhut()`, `throwBall()`, `updateBall()` |
 | FR-28 | After the guardian is defeated, Enter at the boat shall play a 10-frame ending and show the closing quote. | `takeBoat()`, `ending()`, `blackScreen()` |

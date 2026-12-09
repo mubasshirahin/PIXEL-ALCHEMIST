@@ -100,7 +100,7 @@ flowchart LR
 | Field | Value |
 |---|---|
 | Precondition | Map 3 reached (lava created on map 2). |
-| Main flow | 1. The guardian patrols the rectangle x 700–950, y 140–300. 2. Player throws lava (UC-11) and hits it → `killed`. 3. Player walks to the boat (x 783–956, y 297–310) and presses Enter. 4. Ten ending frames play on a 5-second timer. 5. The closing quote is shown on a black screen. |
+| Main flow | 1. The guardian patrols the rectangle x 700–950, y 140–300. 2. Player throws lava (UC-11) and hits it → `killed`. 3. Player walks to the boat (x 783–956, y 297–310) and presses Enter. 4. Ten ending frames play (`ending()` is called from `iDraw()` and from a 5-second timer). 5. The closing quote is shown on a black screen. |
 
 ## 4. User stories
 

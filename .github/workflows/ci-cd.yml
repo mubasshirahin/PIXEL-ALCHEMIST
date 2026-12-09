@@ -60,7 +60,8 @@ jobs:
         shell: pwsh
         env:
           # glaux.lib predates the 2015 CRT and SafeSEH; these flags keep it linkable on the current toolset.
-          LINK: legacy_stdio_definitions.lib /SAFESEH:NO
+          # _LINK_ is appended after MSBuild's own switches, so it wins over the Release /SAFESEH default.
+          _LINK_: legacy_stdio_definitions.lib /SAFESEH:NO
         run: >
           msbuild "${{ env.PROJECT }}"
           /p:Configuration=${{ matrix.configuration }}

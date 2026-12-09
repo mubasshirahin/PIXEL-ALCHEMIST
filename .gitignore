@@ -1,0 +1,18 @@
+# Visual Studio build output
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.log
+*.sdf
+*.suo
+*.user
+.vs/
+ipch/
+
+# CI bundle
+out/
+dist/
